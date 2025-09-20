@@ -61,6 +61,7 @@ input {
   position: relative;
 }
 
+
 input {
   height: 100%;
   width: 100%;
@@ -68,6 +69,11 @@ input {
   padding-left: 2.3rem;
   border-radius: 7px;
   font-weight: 600;
+}
+
+input:focus {
+  border : 2px solid #4ade80 ; 
+  box-shadow : 0px 0px 5px 5px #4ade8050 ; 
 }
 
 input::placeholder {
@@ -82,15 +88,20 @@ input::placeholder {
 }
 
 .text-area-section {
+  height : 100% ; 
   min-height: 150px;
   position: relative;
   background-color: #333333;
   border-radius: 7px;
 }
 
+.text-area-section > input {
+  padding-bottom : 7.3rem ; 
+}
+
 #text-area-icon {
   top: 22px;
-  left: 18px;
+  left: 18px; 
 }
 
 button {
@@ -102,6 +113,16 @@ button {
   margin-top: 7px ;
   cursor : pointer ; 
   margin-bottom : 2rem ; 
+  transition : all 0.3s ease ; 
+}
+
+button:hover {
+  transform : translateY(-2px) ; 
+  box-shadow : 0px 0px 10px 5px #4ade80 ; 
+}
+
+button:active {
+  transform : translateY(0px) ; 
 }
 
 .button-content {
